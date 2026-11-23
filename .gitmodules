@@ -1,0 +1,6 @@
+[submodule "TFM_monitoring/Wokwi"]
+	path = TFM_monitoring/Wokwi
+	url = https://github.com/gonza827/TFM_Wokwi.git
+[submodule "TFM_monitoring/Python"]
+	path = TFM_monitoring/Python
+	url = https://github.com/gonza827/TFM_Python.git
